@@ -1,8 +1,12 @@
 # Brisa
 
-**Brisa** es mi app nativa para macOS para mirar qué está ocupando espacio y revisar opciones de limpieza sin ir a ciegas. Funciona desde la barra de menús o una ventana principal, monitoriza recursos e inventaría carpetas autorizadas. También reúne limpieza de artefactos de proyectos, gestores de paquetes, duplicados, aplicaciones y Docker, con una revisión antes de actuar. Está hecha con Swift y SwiftUI e incluye una CLI y un servidor MCP de solo lectura.
+Una aplicación nativa para macOS que muestra qué ocupa espacio y permite revisar opciones de limpieza de archivos, proyectos y herramientas de desarrollo.
 
-**Alcance conservador y verificable.** Las funciones o elementos sin acceso o pendientes de autorización se indican explícitamente. Identidad, icono y código propios. Las referencias externas de catálogo y herramientas se atribuyen en [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Incluye una ventana principal, acceso desde la barra de menús, una CLI y un servidor MCP de solo lectura. El inventario distingue los elementos accesibles de los que necesitan permisos; las acciones de limpieza se revisan antes de ejecutarse.
+
+[Ejecutar](#ejecutar) · [Lo que puedes hacer](#lo-que-puedes-hacer) · [CLI](#cli) · [Pruebas y verificación](#pruebas-y-verificación)
+
+---
 
 ## Ejecutar
 
