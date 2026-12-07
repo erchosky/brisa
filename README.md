@@ -1,5 +1,10 @@
 # Brisa
 
+Entre los proyectos, las cachés y las herramientas de desarrollo es bastante fácil llenar el disco del Mac sin saber muy bien de dónde salen tantos gigas. Brisa está pensada para ver qué ocupa espacio y decidir qué cosas merece la pena limpiar.
+
+Tiene una app nativa, acceso desde la barra de menús, comandos de terminal y un MCP de solo lectura. La gracia es poder revisar los archivos y el espacio antes de hacer nada, sin que se ponga a borrar cosas por su cuenta.
+
+
 Una aplicación nativa para macOS que muestra qué ocupa espacio y permite revisar opciones de limpieza de archivos, proyectos y herramientas de desarrollo.
 
 Incluye una ventana principal, acceso desde la barra de menús, una CLI y un servidor MCP de solo lectura. El inventario distingue los elementos accesibles de los que necesitan permisos; las acciones de limpieza se revisan antes de ejecutarse.
