@@ -13,6 +13,10 @@ Incluye una ventana principal, acceso desde la barra de menús, una CLI y un ser
 
 ---
 
+## Por dónde empezaría
+
+Yo empezaría por el inventario de un proyecto de prueba. Ahí puedes ver qué carpetas pesan, cuáles son dependencias o cachés y qué acciones te ofrece Brisa antes de limpiar. Si prefieres tirar de terminal, más abajo dejé los comandos de la CLI y cómo usar el MCP para consultar.
+
 ## Ejecutar
 
 Requisitos: macOS 14 o posterior, Xcode o Command Line Tools con Swift 6.0 o posterior y Python 3 para los scripts de construcción y verificación. No hay dependencias de paquetes externos ni conexiones de red; las comprobaciones de gestores de paquetes y Docker ejecutan únicamente binarios locales ya instalados mediante argumentos estructurados (sin concatenar shell). Consulta el [informe de verificación](docs/VERIFICATION.md).
